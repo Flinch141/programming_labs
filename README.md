@@ -1,4 +1,4 @@
-<img width="1636" height="998" alt="image" src="https://github.com/user-attachments/assets/5ddd6959-38c5-4ab9-8c6e-05591614e740" />
+<img width="736" height="958" alt="e2e464faa678651efac27f493337635b" src="https://github.com/user-attachments/assets/58853a77-4616-4ac4-a981-1f2eca122cc3" />
 
 
 # programming_labs
